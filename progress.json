@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:03:01.849Z",
+  "generated_at": "2026-12-07T00:10:39.852Z",
   "items": {
     "lab:13": {
       "kind": "lab",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-06T23:02:55.947Z",
       "language": "python",
       "lines": 91
+    },
+    "lab:24": {
+      "kind": "lab",
+      "id": "24",
+      "title": "Design Your Own Normalization Layer",
+      "difficulty": "easy",
+      "category": "Normalization",
+      "url": "https://www.deep-ml.com/labs/24",
+      "path": "labs/0024-design-your-own-normalization-layer",
+      "first_solved_at": "2026-12-07T00:10:39.305Z",
+      "last_pushed_at": "2026-12-07T00:10:39.305Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
