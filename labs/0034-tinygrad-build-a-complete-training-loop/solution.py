@@ -48,7 +48,7 @@ def train_model(model, X_train, y_train, X_val, y_val, epochs, batch_size, lr):
         #d. Append {'epoch', 'train_loss', 'val_loss', 'val_accuracy'} to history.
         stats = {
             'epoch': epoch,
-            'train_loss':total_loss, 
+            'train_loss':total_loss/nbatches, 
             'val_loss':val_loss, 
             'val_accuracy':val_accuracy,
         }
