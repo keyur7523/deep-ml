@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:10:44.398Z",
+  "generated_at": "2026-12-08T03:50:08.444Z",
   "items": {
     "lab:13": {
       "kind": "lab",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-08T02:10:43.646Z",
       "language": "python",
       "lines": 38
+    },
+    "lab:34": {
+      "kind": "lab",
+      "id": "34",
+      "title": "Tinygrad: Build a Complete Training Loop",
+      "difficulty": "easy",
+      "category": "Tinygrad Fundamentals",
+      "url": "https://www.deep-ml.com/labs/34",
+      "path": "labs/0034-tinygrad-build-a-complete-training-loop",
+      "first_solved_at": "2026-12-08T03:50:07.690Z",
+      "last_pushed_at": "2026-12-08T03:50:07.690Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
