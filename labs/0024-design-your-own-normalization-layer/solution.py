@@ -28,7 +28,7 @@ def normalize(x):
     
     eps = 1e-6
     
-    rms = ((np.mean((x**2 + eps), axis=-1, keepdims=True)) ** 0.5) / 3.0
+    rms = ((np.mean((x**2 + eps), axis=-1, keepdims=True)) ** 0.5) / 5.0
     #xmean = x.mean(-1, keepdims=True)
     #xvar = x.var(-1, keepdims=True)
     #return (x - xmean) / (xvar + eps) ** 0.5
